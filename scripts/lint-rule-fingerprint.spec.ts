@@ -18,19 +18,19 @@ interface Profile {
 // snapshot; they do not re-evaluate that deleted baseline or track its preset.
 const profiles = {
   source: {
-    count: 88,
+    count: 89,
     indexes: [0, 1, 4, 5],
-    sha256: 'da1dfd77cb6eb66be93d8d3820f9b9b68b7aa391c24680f8851c0910298f9e3b',
+    sha256: '0c9957555fbf106446e8908d11fadd94e9290d7d394107534e408dcd4c9f91dc',
   },
   example: {
-    count: 87,
+    count: 88,
     indexes: [0, 1, 2, 4, 5],
-    sha256: '6a2606053bc1ec1de3b02611de88ea51d201dac13a1f193e4934d33c08b95f08',
+    sha256: '0830f56f85388ac988a0a0ea590bbea572991145c5cff87bbc17bea7b685d3c8',
   },
   test: {
-    count: 83,
+    count: 84,
     indexes: [0, 3, 4, 5],
-    sha256: '7995e14926a36c40bd65c474637735222a95fb030395681685f03060e50a7b78',
+    sha256: '1a5c4333f05db09921a045df3303c579174ba66d75c64047325b47da5164a32e',
   },
 } as const satisfies Record<string, Profile>
 

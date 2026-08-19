@@ -209,7 +209,7 @@ export class ReactLoopAgent implements Agent {
 
   private async kick(): Promise<void> {
     try {
-      while (await this.turn()) {}
+      while (await this.turn()) { /* turn() performs the step and reports whether another is owed. */ }
     } catch (_error) {
       // Reported failures and cancellation are contained at the driver boundary.
     } finally {

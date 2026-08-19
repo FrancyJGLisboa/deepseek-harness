@@ -47,6 +47,7 @@
         "prefer-rest-params": "error",
         "prefer-spread": "error",
         "no-array-constructor": "error",
+        "no-empty": "error", // An empty block states what it swallows; a comment inside satisfies the rule.
         "no-unused-expressions": "error",
         "no-unused-vars": [
           "error",
